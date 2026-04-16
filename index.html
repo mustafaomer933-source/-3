@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ترياق</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.box {
+  background: #1b263b;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: black;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+iframe {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ترياق</h1>
+
+<div class="box">
+<p id="dua">اللهم اغفر لها وارحمها واجعل قبرها نوراً</p>
+<button onclick="changeDua()">دعاء جديد</button>
+</div>
+
+<div class="box">
+<p>اللهم اجعل القرآن شفيعاً لها يوم القيامة</p>
+<p>اللهم اجعلها من أهل الجنة بلا حساب</p>
+<p>اللهم ارحمها رحمة واسعة</p>
+<p>اللهم اجمعنا بها في الفردوس الأعلى</p>
+</div>
+
+<div class="box">
+<h3>قراءة قرآن</h3>
+
+<iframe src="https://www.youtube.com/embed/7r6q7YH8J5E"></iframe>
+
+</div>
+
+</div>
+
+<script>
+const duas = [
+"اللهم اغفر لها وارحمها واعفُ عنها",
+"اللهم نور قبرها",
+"اللهم ارفع درجتها في الجنة",
+"اللهم اجعلها من السعداء في الجنة",
+"اللهم اجعل كل حرف قرآن شفيعاً لها"
+];
+
+function changeDua() {
+  let i = Math.floor(Math.random() * duas.length);
+  document.getElementById("dua").innerText = duas[i];
+}
+</script>
+
+</body>
+</html>
